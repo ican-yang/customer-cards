@@ -140,7 +140,7 @@
 
   <div class="card">
     <h1>李根S · 山东济南 四房</h1>
-    <div class="badges"><span class="badge">已交付</span><span class="badge gold">本方案全部设备 · 质保 1 年</span></div>
+    <div class="badges"><span class="badge">已交付</span><span class="badge gold">本方案全部设备 · 质保 1 年</span><button class="shipchip" id="shipOpen">收货信息 ▸</button></div>
     <div class="warranty" id="warrantyBox">
       <div class="big" id="warranty-text">质保中</div>
       <div class="date" id="warranty-date">质保至 2024-10-19</div>
@@ -148,7 +148,6 @@
     </div>
     <div class="grid"><div class="kv"><div class="k">交付日期</div><div class="v">2023-10-19</div></div><div class="kv"><div class="k">主开关</div><div class="v">智能开关</div></div><div class="kv"><div class="k">控制方式</div><div class="v">开关 / 语音 / APP</div></div><div class="kv"><div class="k">当前状态</div><div class="v" style="color:#2f7d5b">已交付</div></div></div>
     <div class="memo"><b>备注</b>：2023-10 方案（套餐3，实付 3027 元）；2026-12 餐厅三开故障，客户付 79 元换新，待快递</div>
-    <div class="badges" style="margin-top:10px"><button class="shipchip" id="shipOpen">收货信息 ▸</button></div>
   </div>
 
   <div class="mask" id="shipMask"><div class="sheet ship-sheet"><h3>收货信息</h3><div class="ship"><div class="sr"><span class="sk">收件人</span><span class="sv">李老师</span></div><div class="sr"><span class="sk">电话</span><span class="sv"><a href="tel:18678390389">18678390389</a></span></div><div class="sr"><span class="sk">地址</span><span class="sv">山东省济南市历城区鲍山街道远洋凤栖翰林北区15号楼</span></div></div><div class="ship-upd">信息更新于 2026-12-02 · 如有变更请联系杨工，本页只显示最新一次</div><button class="btn primary full" id="shipCopy">复制全部</button><button class="btn full" id="shipClose" style="margin-top:8px">关闭</button></div></div><script>(function(){var m=document.getElementById('shipMask'),o=document.getElementById('shipOpen'),c=document.getElementById('shipClose'),cp=document.getElementById('shipCopy');if(!m||!o)return;o.addEventListener('click',function(){m.classList.add('on');document.body.style.overflow='hidden';});function close(){m.classList.remove('on');document.body.style.overflow='';}c.addEventListener('click',close);m.addEventListener('click',function(e){if(e.target===m)close();});cp.addEventListener('click',function(){var txt='李老师，18678390389\n山东省济南市历城区鲍山街道远洋凤栖翰林北区15号楼';var done=function(){cp.textContent='已复制 ✓';setTimeout(function(){cp.textContent='复制全部';},1600);};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(function(){fb();});}else{fb();}function fb(){var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){alert(txt);}document.body.removeChild(ta);}});})();</script>
