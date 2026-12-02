@@ -88,6 +88,25 @@
   .memo b{color:#8a6a34}
   .note{font-size:12px;color:var(--muted);line-height:1.6}
 
+  .shipchip.empty{border-color:#e8e4da;background:#f7f6f2;color:#9aa39f}
+  .shipchip{margin-left:auto;border:1px solid #dcebe2;background:#f1f6f4;color:#1f3d33;
+    font-size:12px;padding:5px 10px;border-radius:999px;cursor:pointer;white-space:nowrap}
+  .ship-sheet{max-height:86vh;overflow:auto}
+  .ship .sr{display:flex;gap:10px;padding:8px 0;border-bottom:1px dashed #ECE7DD;font-size:14px;line-height:1.6}
+  .ship .sr:last-child{border-bottom:0}
+  .ship .sk{flex:0 0 52px;color:#9aa39f}
+  .ship .sv{flex:1 1 auto;color:#1c2b26;word-break:break-all}
+  .ship .sv a{color:#1c2b26;text-decoration:none}
+  .ship-empty{font-size:14px;line-height:1.75;color:#5f6d68;padding:6px 0 16px}
+  .ship-upd{margin:8px 0 14px;font-size:11.5px;color:#9aa39f;line-height:1.6}
+
+  .ship .sr{display:flex;gap:10px;padding:7px 0;border-bottom:1px dashed #ECE7DD;font-size:14px;line-height:1.6}
+  .ship .sr:last-child{border-bottom:0}
+  .ship .sk{flex:0 0 52px;color:#9aa39f}
+  .ship .sv{flex:1 1 auto;color:#1c2b26;word-break:break-all}
+  .ship .sv a{color:#1c2b26;text-decoration:none}
+  .ship-upd{margin-top:8px;font-size:11.5px;color:#9aa39f;line-height:1.6}
+
   .icp{margin-top:6px;font-size:11px;line-height:1.6;opacity:.62}
   .icp a{color:inherit;text-decoration:none}
 
@@ -127,7 +146,10 @@
     </div>
     <div class="grid"><div class="kv"><div class="k">交付日期</div><div class="v">2024-12-01</div></div><div class="kv"><div class="k">主开关</div><div class="v">情景开关</div></div><div class="kv"><div class="k">控制方式</div><div class="v">开关 / 语音 / APP</div></div><div class="kv"><div class="k">当前状态</div><div class="v" style="color:#2f7d5b">已交付</div></div></div>
     
+    <div class="badges" style="margin-top:10px"><button class="shipchip" id="shipOpen">收货信息 ▸</button></div>
   </div>
+
+  <div class="mask" id="shipMask"><div class="sheet ship-sheet"><h3>收货信息</h3><div class="ship"><div class="sr"><span class="sk">收件人</span><span class="sv">李先生</span></div><div class="sr"><span class="sk">电话</span><span class="sv"><a href="tel:13345634168">13345634168</a></span></div><div class="sr"><span class="sk">地址</span><span class="sv">安徽省宣城市宣州区五星乡东溪桥庆丰村海文超市</span></div></div><div class="ship-upd">信息更新于 2026-12-02 · 如有变更请联系杨工，本页只显示最新一次</div><button class="btn primary full" id="shipCopy">复制全部</button><button class="btn full" id="shipClose" style="margin-top:8px">关闭</button></div></div><script>(function(){var m=document.getElementById('shipMask'),o=document.getElementById('shipOpen'),c=document.getElementById('shipClose'),cp=document.getElementById('shipCopy');if(!m||!o)return;o.addEventListener('click',function(){m.classList.add('on');document.body.style.overflow='hidden';});function close(){m.classList.remove('on');document.body.style.overflow='';}c.addEventListener('click',close);m.addEventListener('click',function(e){if(e.target===m)close();});cp.addEventListener('click',function(){var txt='李先生，13345634168\n安徽省宣城市宣州区五星乡东溪桥庆丰村海文超市';var done=function(){cp.textContent='已复制 ✓';setTimeout(function(){cp.textContent='复制全部';},1600);};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(function(){fb();});}else{fb();}function fb(){var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){alert(txt);}document.body.removeChild(ta);}});})();</script>
 
   <div class="card"><h2>您的设备</h2><ul class="items"><li><span>有线网关</span><span class="q">×1个</span></li><li><span>门窗磁</span><span class="q">×1对</span></li><li><span>情景开关（1～4开，42开）</span><span class="q">×3个</span></li><li><span>智能窗帘（直轨单层）</span><span class="q">×1套</span></li><li><span>8寸中控屏</span><span class="q">×1个</span></li><li><span>同轴定阻吸顶喇叭（一拖二）</span><span class="q">×2个</span></li><li><span>智能遥控（红外）</span><span class="q">×1个</span></li></ul></div>
 
